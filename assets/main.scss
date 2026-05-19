@@ -3,6 +3,20 @@
 
 @import "minima";
 
+body {
+  font-family: Georgia, "Times New Roman", Times, "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: Georgia, "Times New Roman", Times, "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", serif;
+  font-weight: 500;
+}
+
 a,
 a:visited {
   color: #222;
