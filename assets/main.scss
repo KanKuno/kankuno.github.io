@@ -3,6 +3,17 @@
 
 @import "minima";
 
+a,
+a:visited {
+  color: #222;
+}
+
+a:hover,
+a:focus {
+  color: #111;
+  text-decoration: underline;
+}
+
 .site-header {
   display: none !important;
 }
@@ -23,9 +34,68 @@
 
 .profile-photo {
   width: 110px;
+  max-width: 110px;
   height: auto;
   border-radius: 4px;
   margin-bottom: 1rem;
+}
+
+.publication-list {
+  margin-left: 0;
+}
+
+.publication-links {
+  line-height: 1.45;
+}
+
+.publication-title-link,
+.publication-title-link:visited,
+.publication-title-text {
+  color: #171717;
+  font-weight: 500;
+}
+
+.publication-title-link:hover,
+.publication-title-link:focus {
+  color: #111;
+}
+
+.publication-coauthors {
+  color: #8a8a8a;
+  font-size: 0.88rem;
+  font-weight: 400;
+}
+
+.publication-coauthors a,
+.publication-coauthors a:visited {
+  color: inherit;
+}
+
+.publication-coauthors a:hover,
+.publication-coauthors a:focus {
+  color: #666;
+}
+
+.publication-secondary-links {
+  color: #8a8a8a;
+  font-size: 0.74rem;
+  margin-left: 0.35rem;
+  white-space: nowrap;
+}
+
+.publication-secondary-links a,
+.publication-secondary-links a:visited {
+  color: inherit;
+}
+
+.publication-secondary-links a:hover,
+.publication-secondary-links a:focus {
+  color: #666;
+}
+
+.research-note {
+  color: #555;
+  font-style: italic;
 }
 
 .social-links {

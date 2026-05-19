@@ -1,0 +1,50 @@
+working_papers:
+  - title: "Strategic Waiting in Centralized Matching: Daycare Assignment"
+    links:
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2311.07920"
+
+  - title: "Buyer Commitment in Bilateral Bargaining: The Case of Online Japanese C2C Market"
+    links:
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2602.13707"
+      - label: "UTMD WP"
+        url: "https://www.mdc.e.u-tokyo.ac.jp/wp/wp-content/uploads/2026/02/UTMD-117.pdf"
+
+  - title: "Unequal Global Convergence"
+    coauthors_html: 'with <a href="https://pages.jh.edu/schatt20/">Shoumitro Chatterjee</a>, <a href="https://sites.google.com/view/elisagiannone/">Elisa Giannone</a>, <a href="https://sites.google.com/view/tkleineberg/home">Tatjana Kleineberg</a>, and <a href="https://lucalooser.com/">Luca Looser</a>'
+    links:
+      - label: "Draft"
+        url: "https://pages.jh.edu/schatt20/papers/SC_EG_convergence.pdf"
+
+  - title: "Daycare Matching with Siblings: Social Implementation and Welfare Evaluation"
+    coauthors_html: 'with <a href="https://sites.google.com/site/dmoriwaki/home">Daisuke Moriwaki</a> and Yoshihiro Takenami'
+    note: "Accepted at the ACM Conference on Economics and Computation (EC'26)"
+    links:
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2604.13597"
+      - label: "UTMD WP"
+        url: "https://www.mdc.e.u-tokyo.ac.jp/wp/wp-content/uploads/2026/04/UTMD-129.pdf"
+      - label: "RIETI DP"
+        url: "https://www.rieti.go.jp/jp/publications/dp/26e031.pdf"
+
+works_in_progress:
+  - title: "Wage Stagnation in the Daycare Industry: A Two-Sided Market Perspective"
+    coauthors_html: 'with <a href="https://keiikegami.github.io/">Kei Ikegami</a>'
+
+  - title: "Spatial Design of Childcare: Where and How to Allocate Public Facilities"
+    coauthors_html: 'with <a href="https://shotarobeppu.github.io/">Shotaro Beppu</a>'
+
+  - title: "Regulation and Private Lodging Markets"
+    title_note: "working title"
+    coauthors_html: 'with Kaede Hanazawa, <a href="https://sites.google.com/site/suguruotaniecon">Suguru Otani</a>, and <a href="https://sites.google.com/site/econyamagishi/">Atsushi Yamagishi</a>'
+
+upcoming_presentations:
+  - date_display: "June 5, 2026"
+    venue: "Kyoto University"
+
+  - date_display: "July 6-10, 2026"
+    venue: "EC'26"
+
+  - date_display: "August 26-28, 2026"
+    venue: "EARIE"
