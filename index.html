@@ -1,15 +1,19 @@
 ---
 layout: home
-title: Kan Kuno | 久野寛
+title: Kan Kuno | 久野 寛
 ---
 
-<h1>Kan Kuno | 久野寛</h1>
+<h1>Kan Kuno | 久野 寛</h1>
 
 <img class="profile-photo" src="{{ '/assets/images/profile_kankuno.jpg' | relative_url }}" alt="Kan Kuno" width="110">
 
-<p>I am a Project Assistant Professor at the University of Tokyo Market Design Center (UTMD). Before joining the University of Tokyo, I obtained a Ph.D. in Economics from Penn State in 2024. [<a href="{{ '/assets/pdf/kankuno_cv.pdf' | relative_url }}">cv</a>]</p>
+<p>I am a Project Assistant Professor at the University of Tokyo Market Design Center (UTMD). Before joining the University of Tokyo, I obtained a Ph.D. in Economics from Penn State in 2024.</p>
 
 <p>Email: kankuno[at]e.u-tokyo.ac.jp</p>
+
+<h2>Curriculum Vitae</h2>
+
+<p>[<a href="{{ '/assets/pdf/kankuno_cv.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">here</a>]</p>
 
 <h2>Research Interests</h2>
 
@@ -32,14 +36,14 @@ title: Kan Kuno | 久野寛
     <li>
       {% assign primary_link = paper.links | first %}
       {% if primary_link %}
-        <a class="publication-title-link" href="{{ primary_link.url }}">{{ paper.title }}</a>
+        <a class="publication-title-link" href="{{ primary_link.url }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a>
       {% else %}
         <span class="publication-title-text">{{ paper.title }}</span>
       {% endif %}
       {% if paper.title_note %} <span class="research-note">({{ paper.title_note }})</span>{% endif %}
       {% if paper.coauthors_html %} <span class="publication-coauthors">{{ paper.coauthors_html }}</span>{% endif %}
       {% if paper.links.size > 1 %}
-        <span class="publication-secondary-links">[{% for link in paper.links offset:1 %}<a href="{{ link.url }}">{{ link.label }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}]</span>
+        <span class="publication-secondary-links">[{% for link in paper.links offset:1 %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}]</span>
       {% endif %}
       {% if paper.note %}<br><span class="research-note">{{ paper.note }}</span>{% endif %}
     </li>
