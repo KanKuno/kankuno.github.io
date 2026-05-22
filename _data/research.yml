@@ -19,7 +19,7 @@ working_papers:
 
   - title: "Daycare Matching with Siblings: Social Implementation and Welfare Evaluation"
     coauthors_html: 'with <a href="https://sites.google.com/site/dmoriwaki/home">Daisuke Moriwaki</a> and Yoshihiro Takenami'
-    note: "Accepted at the ACM Conference on Economics and Computation (ACM EC)"
+    note: "Accepted at the ACM Conference on Economics and Computation (EC 2026)"
     links:
       - label: "arXiv"
         url: "https://arxiv.org/abs/2604.13597"
@@ -44,7 +44,7 @@ upcoming_presentations:
     venue: "Kyoto University"
 
   - date_display: "July 6-10, 2026"
-    venue: "ACM EC"
+    venue: "EC"
 
   - date_display: "August 26-28, 2026"
     venue: "EARIE"
