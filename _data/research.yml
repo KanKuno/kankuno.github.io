@@ -1,3 +1,5 @@
+interests: "Empirical Industrial Organization, Applied Microeconomics, Market Design"
+
 working_papers:
   - title: "Strategic Waiting in Centralized Matching: Daycare Assignment"
     links:
@@ -35,16 +37,18 @@ works_in_progress:
   - title: "Spatial Design of Childcare: Where and How to Allocate Public Facilities"
     coauthors_html: 'with <a href="https://shotarobeppu.github.io/">Shotaro Beppu</a>'
 
-  - title: "Regulation and Private Lodging Markets"
-    title_note: "working title"
+  - title: "Quantifying Barriers to Formalization: Evidence from a License Requirement on a Short-Term-Rental Platform"
     coauthors_html: 'with Kaede Hanazawa, <a href="https://sites.google.com/site/suguruotaniecon">Suguru Otani</a>, and <a href="https://sites.google.com/site/econyamagishi/">Atsushi Yamagishi</a>'
 
-upcoming_presentations:
-  - date_display: "June 5, 2026"
-    venue: "Kyoto University"
-
-  - date_display: "July 6-10, 2026"
-    venue: "EC"
-
-  - date_display: "August 26-28, 2026"
-    venue: "EARIE"
+# Older entries without exact dates appear only in the CV.
+presentations:
+  - {year: 2024, venue: APIOC}
+  - {year: 2025, venue: Waseda University, type: seminar}
+  - {year: 2025, venue: IIOC}
+  - {year: 2025, venue: ESWC}
+  - {year: 2025, venue: EARIE}
+  - {year: 2025, venue: APIOC}
+  - {date: "2026-06-05", venue: Kyoto University, type: seminar}
+  - {date: "2026-07-06", end: "2026-07-10", venue: EC}
+  - {date: "2026-08-26", end: "2026-08-28", venue: EARIE}
+  - {date: "2026-12-11", venue: APIOC}

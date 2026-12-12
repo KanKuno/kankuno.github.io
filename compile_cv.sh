@@ -1,9 +1,10 @@
 #!/bin/bash
-
 set -euo pipefail
-
-repo_root="$(cd "$(dirname "$0")" && pwd)"
-cd "$repo_root/cv"
-
-# Build the published CV PDF from the local LaTeX source.
-latexmk -pdf -jobname=kankuno_cv -outdir="$repo_root/assets/pdf" main.tex
+cd "$(dirname "$0")"
+build=$(mktemp -d)
+trap 'rm -rf "$build"' EXIT
+ruby cv/research.rb > "$build/research.tex"
+cp cv/main.tex "$build/"
+(cd "$build" && pdflatex -halt-on-error -interaction=nonstopmode main.tex)
+mkdir -p assets/pdf
+cp "$build/main.pdf" assets/pdf/kankuno_cv.pdf

@@ -17,17 +17,28 @@ title: Kan Kuno | 久野 寛
 
 <h2>Research Interests</h2>
 
-<p>Empirical Industrial Organization, Applied Microeconomics, Market Design</p>
+<p>{{ site.data.research.interests | escape }}</p>
 
-<h2>Upcoming Presentations</h2>
-
-<ul class="publication-list">
-  {% for presentation in site.data.research.upcoming_presentations %}
-    <li>
-      {{ presentation.date_display }}: {{ presentation.venue }}
-    </li>
-  {% endfor %}
-</ul>
+<section id="presentations" hidden>
+  <h2>Upcoming and Recent Presentations</h2>
+  <ul class="publication-list">
+    {% for talk in site.data.research.presentations %}
+      {% unless talk.date %}{% continue %}{% endunless %}
+      {% assign start_month = talk.date | date: "%Y-%m" %}
+      {% assign end_month = talk.end | date: "%Y-%m" %}
+      <li data-end="{{ talk.end | default: talk.date }}">
+        {%- if talk.end and start_month == end_month -%}
+          {{ talk.date | date: "%B %-d" }}–{{ talk.end | date: "%-d, %Y" }}
+        {%- elsif talk.end -%}
+          {{ talk.date | date: "%B %-d, %Y" }} – {{ talk.end | date: "%B %-d, %Y" }}
+        {%- else -%}
+          {{ talk.date | date: "%B %-d, %Y" }}
+        {%- endif -%}: {{ talk.venue | escape }}
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+<script src="{{ '/assets/presentations.js' | relative_url }}" defer></script>
 
 <h2>Working Papers</h2>
 

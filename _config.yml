@@ -3,3 +3,15 @@ theme: minima
 
 include:
   - static
+
+exclude:
+  - cv
+  - compile_cv.sh
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - assets/pdf/*.aux
+  - assets/pdf/*.log
+  - assets/pdf/*.fls
+  - assets/pdf/*.out
+  - assets/pdf/*.fdb_latexmk

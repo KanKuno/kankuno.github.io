@@ -1,12 +1,15 @@
 \documentclass[11pt]{article}
 
-\usepackage[margin=1in]{geometry}
+\usepackage[margin=1in,top=0.8in,bottom=0.8in]{geometry}
 \usepackage[hidelinks]{hyperref}
-\usepackage{enumitem}
+\renewcommand{\labelitemi}{$\bullet$}
+\setlength{\leftmargini}{1.5em}
+\setlength{\leftmarginii}{1.5em}
+\let\originalitemize\itemize
+\renewcommand{\itemize}{\originalitemize\setlength{\itemsep}{0.16em}\setlength{\parsep}{0pt}}
 
-\setlist[itemize]{leftmargin=1.5em, itemsep=0.25em, topsep=0.25em}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0.25em}
+\setlength{\parskip}{0.16em}
 
 \begin{document}
 
@@ -37,32 +40,7 @@ Committee: Karl Schurter (chair), Paul Grieco, Ran Shorrer
 \item \textbf{B.A. in Economics}, The University of Tokyo, 2016
 \end{itemize}
 
-\section*{Research Interests}
-Empirical Industrial Organization, Applied Microeconomics, Market Design
-
-\section*{Working Papers}
-\begin{itemize}
-\item \textit{Strategic Waiting in Centralized Matching: Daycare Assignment}
-\item \textit{Buyer Commitment in Bilateral Bargaining: The Case of Online Japanese C2C Market}
-\item \textit{Unequal Global Convergence}, with Shoumitro Chatterjee, Elisa Giannone, Tatjana Kleineberg, and Luca Looser
-\item \textit{Daycare Matching with Siblings: Social Implementation and Welfare Evaluation}, with Daisuke Moriwaki and Yoshihiro Takenami
-  \begin{itemize}
-  \item Accepted at the ACM Conference on Economics and Computation (EC 2026)
-  \end{itemize}
-\end{itemize}
-
-\section*{Invited Seminars}
-\begin{itemize}
-\item 2025: Waseda University
-\item 2026: Kyoto University (scheduled)
-\end{itemize}
-
-\section*{Conference Presentations}
-\begin{itemize}
-\item 2024: APIOC
-\item 2025: IIOC, ESWC, EARIE, APIOC
-\item 2026: EC (scheduled), EARIE (scheduled)
-\end{itemize}
+\input{research.tex}
 
 \section*{Grants}
 \begin{itemize}
